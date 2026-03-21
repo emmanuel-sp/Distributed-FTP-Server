@@ -2,7 +2,6 @@
 #include <iostream>
 #include <arpa/inet.h>
 #include <unistd.h>
-#include "myftpserver.h"
 #include <string>
 #include <fstream>
 #include <cstring>
@@ -10,7 +9,7 @@
 #include <cstdio>
 
 #define PORT 60007
-#define SERVER_IP "172.19.49.101"
+#define SERVER_IP "127.0.0.1"
 
 int main() {
 

@@ -33,8 +33,3 @@ $(CLIENT_TARGET): $(CLIENT_OBJS)
 clean:
 	rm -f $(SERVER_TARGET) $(CLIENT_TARGET) $(SERVER_OBJS) $(CLIENT_OBJS)
 
-cleanout:
-	rm -f $(SERVER_OBJS) $(CLIENT_OBJS)
-
-test:
-	$(CXX) $(CXXFLAGS) test.cpp -o test
