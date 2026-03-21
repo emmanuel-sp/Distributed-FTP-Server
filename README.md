@@ -1,4 +1,4 @@
-# Distributed FTP Server
+# FTP Server
 
 A client-server FTP application built with TCP sockets in C++. The server handles file operations from a connected client using a simple text-based command protocol.
 
